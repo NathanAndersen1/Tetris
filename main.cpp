@@ -1,14 +1,15 @@
 #include <iostream>
 #include <vector>
 
+// calling functions
+std::vector<std::vector<char>> creating2dMatrix(int width, int height, char tile);
+void printMatrix(const std::vector<std::vector<char>> matrix);
 
+// contains main game loop and exit condition
 int main() {
-    std::vector<std::vector<int>> numbers = {{1, 2, 3, 4, 5}};
+    std::vector<std::vector<char>> map = creating2dMatrix(10,20,'#');
+    printMatrix(map);
 
-
-
-
-    std::cout << "C++ environment is working! Vector size: " << numbers[0].size() << std::endl;
     return 0;
 }
 
@@ -39,4 +40,6 @@ void printMatrix(std::vector<std::vector<char>> matrix) {
         }
         std::cout << "\n";
     }
+
+    return;
 }
